@@ -4,8 +4,8 @@ Scripts I am building as I learn with a description of how to run it and what it
 
 ## parser.py - SSH log parser
 This script counts failed login attempts per IP and reports potential brute force suspects
-To run use: `python3 parser.py (file)`
-A sample log file is included to test. 
+- To run use: `python3 parser.py (file)`
+- A sample log file is included to test. 
 
 
 
