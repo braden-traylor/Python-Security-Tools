@@ -7,5 +7,7 @@ This script counts failed login attempts per IP and reports potential brute forc
 - To run use: `python3 parser.py (file)`
 - A sample log file is included to test. 
 
+This script was fairly simple. From a C++ background, python seems to just work. The hardest
+thing I've encountered so far is getting used to the syntax
 
 
